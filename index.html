@@ -1,0 +1,13 @@
+
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>KING Quiz Hub</title>
+<link rel='stylesheet' href='style.css'></head><body>
+<div class='box' id='start'>
+<h1>👑 KING Quiz Hub</h1>
+<input id='name' placeholder='Student Name'><input id='roll' placeholder='Roll Number'>
+<button onclick='begin()'>Start Quiz</button></div>
+<div class='box hide' id='quiz'><div id='timer'></div><div id='q'></div><div id='opts'></div>
+<button onclick='nextQ()'>Next</button><button onclick='finish()'>Submit</button></div>
+<div class='box hide' id='result'><h2>Result</h2><div id='score'></div><div id='cert'></div>
+<button onclick='window.print()'>Print Certificate</button></div>
+<script src='questions.js'></script><script src='script.js'></script></body></html>
